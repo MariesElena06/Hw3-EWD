@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+
+    <title> Study Group and Peer Tutoring Hub - Portfolio </title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link"> Skip to main content </a>
+
+    <header>
+        <h1> Portfolio </h1>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <p class="nav_text"> Navigate around the pages </p>
+
+        <ul>
+            <li><a href="index.html"> Home </a></li>
+            <li><a href="about.html"> About us </a></li>
+            <li><a href="overview.html"> Overview </a></li>
+            <li><a href="data.html"> Data </a></li>
+            <li><a href="chatbot.html"> Chatbot </a></li>
+            <li><a href="contact.html"> Contact/Feedback </a></li>
+            <li><a href="portfolio.html" class="active"> Portfolio </a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <section class="section1"> 
+            <h2> Community Study Portfolio </h2>
+
+            <p> Browse and contribute! </p>
+            <p> Study projects, learning resources and tutoring materials created by students for students. </p>
+
+            <h3> How does this work? </h3>
+
+            <p> Students can upload and share study-related projects that may help other students learn. </p>
+        </section>
+
+        <section class="section1">
+            <h2> Current Study Categories </h2>
+
+            <div class="container">
+                <article class="box">
+                    <h3> Web Development </h3>
+
+                    <p> Frontend development using HTML, CSS and JavaScript to build interactive web applications. </p>
+                </article>
+
+                <article class="box">
+                    <h3> Programming Languages </h3>
+
+                    <p> Learning programming paradigms and languages such as C, Java and Python for problem solving. </p>
+                </article>
+
+                <article class="box">
+                    <h3> Algorithms & Data Structures </h3>
+
+                    <p> Core concepts like sorting, searching, trees, graphs and algorithm complexity analysis. </p>
+                </article>
+
+                <article class="box">
+                    <h3> Databases </h3>
+
+                    <p> Relational database design, SQL queries, normalization and data modeling techniques. </p>
+                </article>
+
+                <article class="box">
+                    <h3> Operating Systems </h3>
+
+                    <p> Processes, memory management, file systems and concurrency in modern operating systems. </p>
+                </article>
+
+                <article class="box">
+                    <h3> Computer Architecture </h3>
+
+                    <p> CPU design, instruction cycles, memory hierarchy and how hardware components interact. </p>
+                </article>
+            </div>
+        </section>
+            
+        <section class="section1 submit-project">
+            <h2> Submit a Study Project </h2>
+
+            <form id="portfolioForm" class="form" novalidate>
+
+                <fieldset class="fieldset">
+                    <legend> Project Details </legend>
+
+                    <div>
+                        <label for="projectName"> Project Name </label>
+                        <input class="input_field" type="text" id="projectName" aria-describedby="nameError">
+                        <span class="error" id="nameError"></span>
+                    </div>
+
+                    <div>
+                        <label for="description"> Description </label>
+                        <textarea class="input_field" id="description" aria-describedby="descError"></textarea>
+                        <span class="error" id="descError"></span>
+                    </div>
+
+                    <div>
+                        <label for="url"> Project URL </label>
+                        <input class="input_field" type="url" id="url" aria-describedby="urlError">
+                        <span class="error" id="urlError"></span>
+                    </div>
+
+                    <div>
+                        <label for="category"> Study Area </label>
+
+                        <select class="input_field" id="category" aria-describedby="catError">
+                            <option value=""> Select </option>
+                            <option> Web Development </option>
+                            <option> Programming Languages </option>
+                            <option> Algorithms and Data Structures </option>
+                            <option> Databases </option>
+                            <option> Operating Systems </option>
+                            <option> Computer Architecture </option>
+
+                        </select>
+
+                        <span class="error" id="catError"></span>
+                    </div>
+
+                    <div>
+                        <label for="technologies"> Technologies Used </label>
+                        <input class="input_field" type="text" id="technologies" aria-describedby="techError" placeholder="e.g. HTML, CSS, JavaScript, Python">
+                        <span class="error" id="techError"></span>
+                    </div>
+
+                    <div>
+                        <label for="date"> Completion Date </label>
+                        <input class="input_field" type="date" id="date" aria-describedby="dateError">
+                        <span class="error" id="dateError"></span>
+                    </div>
+
+                    <div>
+                        <label for="image"> Upload Image </label>
+                        <input type="file" id="image" class="input_field" accept="image/*" aria-describedby="imgError">
+                        <span class="error" id="imgError"></span>
+                    </div>
+
+                    <div class="button-group">
+                        <button class="button" type="submit"> Add Project </button>
+                        <button class="button" type="reset"> Reset </button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+
+        <section class="section1">
+            <h2> Submitted Study Projects </h2>
+
+            <div class="table-wrapper">
+                <table id="projectsTable" class="table_design">
+                    <caption class="caption"> Overview of all projects submitted by students </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col"> Project </th>
+                            <th scope="col"> Description </th>
+                            <th scope="col"> URL </th>
+                            <th scope="col"> Category </th>
+                            <th scope="col"> Technologies </th>
+                            <th scope="col"> Image </th>
+                            <th scope="col"> Date </th>
+                        </tr>
+                    </thead>
+
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="portfolio.js"></script>
+
+    <footer>
+            <p> Study Group and Peer Tutoring Hub - Mărieș Elena-Maria - 2026 </p>
+    </footer>
+</body>
+
+</html>

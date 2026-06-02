@@ -1,0 +1,29 @@
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.button {
+    width: auto;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.button:hover {
+    color: white;
+    outline: 3px solid white;
+    outline-offset: 2px;
+    transform: translateY(-1px);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
